@@ -1,0 +1,1 @@
+# vipratech-django-assignment
